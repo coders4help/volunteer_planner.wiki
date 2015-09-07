@@ -7,3 +7,4 @@
 * keep volatile or environment specific data or values out of repository
 * don't commit generated, cache or runtime created files
 * use `.gitignore` to prevent others from accidentally committing runtime files
+* PEP8 is __mandatory__
