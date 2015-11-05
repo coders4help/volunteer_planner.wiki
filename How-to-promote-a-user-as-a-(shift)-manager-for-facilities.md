@@ -1,4 +1,4 @@
-*Note*: this manual assumes you are running a local development server at port `8000`. Change server address accordingly, if you run on a different hostname/port.
+*Note*: this manual assumes you are running a local development server at `localhost:8000`. Change server address accordingly, if you run on a different hostname/port.
 
 1. As an `superuser`, create a User Group (if not existing yet) at http://localhost:8000/admin/auth/group/ having the following permissions:
 
