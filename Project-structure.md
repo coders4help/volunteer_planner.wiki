@@ -1,4 +1,6 @@
-# Project Structure
+# TODO: THIS PAGE IS OUTDATED AND NEEDS WORK
+
+# Project Structure 
 
 This document tries to give an overview about which module is supposed to contain what kind of functionality. Keep in mind: The structure of the Django project is not fixed, yet. Feel free to correct this overview in case something changed.
 
