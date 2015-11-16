@@ -1,15 +1,13 @@
-
-
 # Project Structure 
 
 This document tries to give an overview about which module is supposed to contain what kind of functionality. Keep in mind: The structure of the Django project is not fixed, yet. Feel free to correct this overview in case something changed.
 
 * _**volunteer_planner**_
   * _**accounts**_: Accounts are the actual user accounts. The midterm plan is to separate the actual user accounts (containing things like user name, mail and password hash) from the actual profile. We could then use the Django user management extension for login stuff. Any domain-specific stuff could be handled by the profiles.
-  * _**api**_:
-  * _**blue_print**_: Blue prints are some kind of template for shift planners. A blue print can be used to assign tasks (e.g. kitchen work) to different shifts (e.g. time slots) of the day and defining the amount of people who are needed for the task. The template can, then, be applied to different days (e.g. each Monday or for the whole week).
-  * _**common**_: Common stuff like template filters.
-  * _**content**_: 
+  * _**api**_: currently empty
+  * _**blueprint**_: Blue prints are some kind of template for shift planners. A blue print can be used to assign tasks (e.g. kitchen work) to different shifts (e.g. time slots) of the day and defining the amount of people who are needed for the task. The template can, then, be applied to different days (e.g. each Monday or for the whole week).
+  * _**common**_: Common stuff like template filters and configuration loading. 
+  * _**content**_: Management of flatpages. They are used for storing multilingual content in the database. Note: Translation strings and internationalisation are extensively used but flat pages are for large texts that do not change often (e.g. FAQ) but still vary in each country/language.    
   * _**google_tools**_: 
   * _**locale**_: Configuration files for different languages.
   * _**news**_: 
