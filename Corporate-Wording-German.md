@@ -16,7 +16,8 @@ SONDERN: "Ich gehe nicht raus, weil es schneit."
 <br>
 
 Nutze immer die aktive Form eines Verbs:
-NICHT: "Die Helferinnen und Helfer wurden von den Aufgaben überwältigt."
+
+NICHT: "Die Helferinnen und Helfer wurden von den Aufgaben überwältigt."<br>
 
 SONDERN: "Die Aufgaben überwältigten die Helferinnen und Helfer."
 
